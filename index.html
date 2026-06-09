@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonic Shadow - Street Card Rhythm</title>
+  <meta name="description" content="Sonic Shadow is an offline graffiti rhythm arcade game with poker-inspired visuals, 50 levels, saved progress, music, and fast tap controls.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #08090b;
+      --panel: rgba(18, 20, 24, 0.82);
+      --text: #f7f7f3;
+      --muted: #b9bec8;
+      --cyan: #18f0ff;
+      --pink: #ff2e9b;
+      --lime: #b5ff19;
+      --orange: #ff9b18;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Avenir Next, Avenir, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(24, 240, 255, 0.22), transparent 30%),
+        radial-gradient(circle at 78% 10%, rgba(181, 255, 25, 0.20), transparent 28%),
+        radial-gradient(circle at 18% 92%, rgba(255, 46, 155, 0.20), transparent 30%),
+        radial-gradient(circle at 85% 82%, rgba(255, 155, 24, 0.18), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--cyan);
+    }
+
+    .shell {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      min-height: 92vh;
+      display: grid;
+      align-items: center;
+      padding: 48px 0;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr minmax(260px, 380px);
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+    }
+
+    h1 {
+      margin: 10px 0 16px;
+      font-size: clamp(3rem, 8vw, 6rem);
+      line-height: 0.95;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    .lead {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      border: 2px solid var(--text);
+      border-radius: 6px;
+      background: var(--panel);
+      color: var(--text);
+      font-weight: 800;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .button.primary {
+      border-color: var(--cyan);
+      box-shadow: 0 0 22px rgba(24, 240, 255, 0.25);
+    }
+
+    .phone-shot {
+      width: min(100%, 380px);
+      margin-left: auto;
+      border-radius: 34px;
+      border: 3px solid rgba(255, 255, 255, 0.82);
+      box-shadow: 0 26px 80px rgba(0, 0, 0, 0.50);
+      display: block;
+    }
+
+    section {
+      padding: 72px 0;
+    }
+
+    h2 {
+      margin: 0 0 22px;
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1.05;
+      text-transform: uppercase;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .feature {
+      min-height: 180px;
+      padding: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+
+    .feature strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+      color: var(--text);
+    }
+
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .screenshots {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .screenshots img {
+      width: 100%;
+      display: block;
+      border-radius: 18px;
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.38);
+    }
+
+    footer {
+      padding: 38px 0 52px;
+      color: var(--muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    @media (max-width: 840px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .phone-shot {
+        margin: 0 auto;
+      }
+
+      .grid,
+      .screenshots {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell hero">
+      <div>
+        <div class="eyebrow">Offline rhythm arcade</div>
+        <h1>Sonic Shadow</h1>
+        <p class="lead">A graffiti-lit street rhythm game with poker-inspired blocks, quick tap timing, rising difficulty, and 50 levels built for fast offline play.</p>
+        <div class="actions">
+          <a class="button primary" href="#screenshots">View Screenshots</a>
+          <a class="button" href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+      <img class="phone-shot" src="appstore/screenshots/iphone_6_3_1206x2622/01_gameplay_1206x2622.png" alt="Sonic Shadow gameplay screenshot">
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="shell">
+        <h2>Hit The Beat</h2>
+        <div class="grid">
+          <div class="feature">
+            <strong>50 Levels</strong>
+            <p>Clear progressively faster stages with tighter timing, denser note patterns, and saved star progress.</p>
+          </div>
+          <div class="feature">
+            <strong>Poker Style</strong>
+            <p>Card blocks, suit markers, and neon street-art details give every lane a bold arcade identity.</p>
+          </div>
+          <div class="feature">
+            <strong>Offline Play</strong>
+            <p>No account, no internet connection, and no online services are required to play.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="shell">
+        <h2>Screenshots</h2>
+        <div class="screenshots">
+          <img src="appstore/screenshots/iphone_6_3_1206x2622/01_gameplay_1206x2622.png" alt="Gameplay lanes">
+          <img src="appstore/screenshots/iphone_6_3_1206x2622/02_main_menu_1206x2622.png" alt="Main menu">
+          <img src="appstore/screenshots/iphone_6_3_1206x2622/03_settings_1206x2622.png" alt="Settings panel">
+          <img src="appstore/screenshots/iphone_6_3_1206x2622/04_level_select_1206x2622.png" alt="Level selection">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">
+     
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
